@@ -3,8 +3,6 @@ import Button from '@/components/ui/Button';
 import TextAnimation from '@/components/ui/TextAnimation';
 import ImageOrVideo from '@/components/ui/ImageOrVideo';
 import ScrollReveal from '@/components/ui/ScrollReveal';
-import Tag from '@/components/ui/Tag';
-import { Utensils, Waves, Wine } from 'lucide-react';
 
 export default function HeroSection(): React.JSX.Element {
   return (
