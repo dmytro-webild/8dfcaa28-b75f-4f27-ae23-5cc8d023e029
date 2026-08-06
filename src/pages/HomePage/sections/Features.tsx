@@ -10,33 +10,12 @@ export default function FeaturesSection(): React.JSX.Element {
     <div id="features" data-section="features">
         <SectionErrorBoundary name="features">
               <FeaturesBentoGrid
-          tag="Why Visit Us"
-          title="The Perfect Pub Experience"
-          description="Discover why locals and visitors choose The Red Lion for their coastal getaway."
-          features={[
-            {
-              title: "Fresh Local Produce",
-              description: "Sourced daily from Cornwall’s finest farmers and fishermen.",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893461.jpg",
-            },
-            {
-              title: "Craft & Real Ales",
-              description: "An extensive range of local ales and premium craft beers on tap.",
-              imageSrc: "http://img.b2bpic.net/free-photo/filling-beer-glass_23-2148111066.jpg",
-            },
-            {
-              title: "Cosy Atmosphere",
-              description: "Warm fireplaces, authentic character, and a welcoming team.",
-              imageSrc: "http://img.b2bpic.net/free-photo/vertical-image-luxurious-dining-room-with-ornate-chairs-as-seen-through-open-door_181624-24717.jpg",
-            },
-            {
-              title: "Live Community Hub",
-              description: "Regular live music events and local community celebrations.",
-              imageSrc: "http://img.b2bpic.net/free-photo/acoustic-guitar-black-background-with-candles_169016-62302.jpg",
-            },
-          ]}
-          textAnimation="fade-blur"
-        />
+        tag="Why Visit Us"
+        title="The Perfect Pub Experience"
+        description="Discover why locals and visitors choose The Red Lion for their coastal getaway."
+        features={[{"title":"Craft & Real Ales","description":"An extensive range of local ales and premium craft beers on tap.","imageSrc":"http://img.b2bpic.net/free-photo/filling-beer-glass_23-2148111066.jpg"},{"title":"Cosy Atmosphere","imageSrc":"http://img.b2bpic.net/free-photo/vertical-image-luxurious-dining-room-with-ornate-chairs-as-seen-through-open-door_181624-24717.jpg","description":"Warm fireplaces, authentic character, and a welcoming team."},{"title":"Live Community Hub","description":"Regular live music events and local community celebrations.","imageSrc":"http://img.b2bpic.net/free-photo/acoustic-guitar-black-background-with-candles_169016-62302.jpg"}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
