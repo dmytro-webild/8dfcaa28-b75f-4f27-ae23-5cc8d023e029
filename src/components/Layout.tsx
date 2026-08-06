@@ -16,10 +16,6 @@ export default function Layout() {
     "href": "#about"
   },
   {
-    "name": "Menu",
-    "href": "#menu"
-  },
-  {
     "name": "Contact",
     "href": "#contact"
   },
