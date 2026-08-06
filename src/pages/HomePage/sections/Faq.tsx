@@ -22,10 +22,7 @@ export default function FaqSection(): React.JSX.Element {
               question: "Are you dog friendly?",
               answer: "Absolutely! We love welcoming furry friends in the pub.",
             },
-            {
-              question: "Do you have vegetarian options?",
-              answer: "Yes, our menu includes a variety of vegetarian and vegan choices.",
-            },
+
           ]}
           textAnimation="fade-blur"
         />
