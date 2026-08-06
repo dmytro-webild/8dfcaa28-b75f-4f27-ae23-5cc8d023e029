@@ -1,43 +1,50 @@
-import React from 'react';
-import Button from '@/components/ui/Button';
-import TextAnimation from '@/components/ui/TextAnimation';
-import ImageOrVideo from '@/components/ui/ImageOrVideo';
-import ScrollReveal from '@/components/ui/ScrollReveal';
+import Button from "@/components/ui/Button";
+import TextAnimation from "@/components/ui/TextAnimation";
+import ImageOrVideo from "@/components/ui/ImageOrVideo";
 
-export default function HeroSection(): React.JSX.Element {
+export default function HeroSection() {
   return (
-    <div data-webild-section="Hero" id="hero">
-      <section aria-label="Hero section" className="relative w-full min-h-[70vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 w-full h-full">
-          <ImageOrVideo
-            imageSrc="https://storage.googleapis.com/webild/users/user_3HVH8DuWjLbu1ZBz99dN3DDNiEp/uploaded-1786013190911-bahc27jf.jpg"
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-black/50" />
+    <section
+      id="hero"
+      data-webild-section="HeroSection"
+      className="relative w-full min-h-[85vh] md:min-h-svh flex items-center justify-center overflow-hidden"
+    >
+      {/* Full-width hero image spanning the entire area */}
+      <div className="absolute inset-0 w-full h-full -z-10 overflow-hidden">
+        <ImageOrVideo
+          imageSrc=""
+          className="w-full h-full object-cover scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/30" />
+        <div className="absolute inset-0 bg-black/30" />
+      </div>
+
+      <div className="w-content-width mx-auto flex flex-col items-center text-center gap-6 relative z-10">
+        <div className="px-4 py-1.5 text-sm card rounded-full backdrop-blur-md bg-background/80 border border-foreground/10">
+          <p className="font-medium tracking-wide">Welcome to The Red Lion</p>
         </div>
 
-        <ScrollReveal variant="fade-blur" className="relative z-10 flex flex-col items-center text-center gap-6 w-content-width mx-auto px-4">
-          <TextAnimation
-            text="Welcome to The Red Lion"
-            variant="slide-up"
-            gradientText={false}
-            tag="h1"
-            className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight text-white text-balance"
-          />
+        <TextAnimation
+          text="The Perfect Pub Experience"
+          variant="slide-up"
+          gradientText={false}
+          tag="h1"
+          className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-foreground text-balance max-w-content-width"
+        />
 
-          <TextAnimation
-            text="A classic coastal pub in the heart of Newquay, Cornwall. Serving fresh local seafood, hearty pub classics, and fine Cornish ale with unforgettable sea views."
-            variant="fade-blur"
-            gradientText={false}
-            tag="p"
-            className="text-lg md:text-xl text-white/90 max-w-content-width text-balance"
-          />
+        <TextAnimation
+          text="Experience authentic Cornish hospitality, traditional pub classics, and fine local ales in a historic coastal setting."
+          variant="fade-blur"
+          gradientText={false}
+          tag="p"
+          className="max-w-content-width text-lg md:text-xl text-foreground/90 leading-relaxed text-balance"
+        />
 
-          <div className="flex flex-wrap justify-center gap-4 mt-2">
-            <Button text="Book Now" href="#contact" variant="primary" />
-          </div>
-        </ScrollReveal>
-      </section>
-    </div>
+        <div className="flex flex-wrap justify-center items-center gap-4 mt-4">
+          <Button text="Book a Table" href="#contact" variant="primary" />
+          <Button text="Explore Menu" href="#menu" variant="secondary" />
+        </div>
+      </div>
+    </section>
   );
 }
