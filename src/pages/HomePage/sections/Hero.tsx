@@ -12,12 +12,6 @@ export default function HeroSection(): React.JSX.Element {
       <section aria-label="Hero section" className="relative overflow-hidden">
         <div className="flex flex-col w-content-width mx-auto">
           <div className="flex flex-col items-center text-center gap-6 max-w-content-width mx-auto">
-            <div className="flex flex-wrap justify-center gap-2">
-              <Tag text="Traditional Cornish Pub" icon={Utensils} />
-              <Tag text="Overlooking Towan Beach" icon={Waves} />
-              <Tag text="Local Ales & Fine Wine" icon={Wine} />
-            </div>
-
             <TextAnimation
               text="Welcome to The Red Lion"
               variant="slide-up"
@@ -35,15 +29,14 @@ export default function HeroSection(): React.JSX.Element {
             />
 
             <div className="flex flex-wrap justify-center gap-4 mt-2">
-              <Button text="View Our Menu" href="#menu" variant="primary" />
-              <Button text="Book a Table" href="#contact" variant="secondary" />
+              <Button text="Book Now" href="#contact" variant="primary" />
             </div>
           </div>
 
           <ScrollReveal variant="slide-up" className="w-full">
             <div className="relative w-full h-[400px] md:h-[520px] rounded-theme overflow-hidden card">
               <ImageOrVideo
-                imageSrc="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1600&q=80"
+                imageSrc="https://storage.googleapis.com/webild/users/user_3HVH8DuWjLbu1ZBz99dN3DDNiEp/uploaded-1786013190911-bahc27jf.jpg"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent pointer-events-none" />
