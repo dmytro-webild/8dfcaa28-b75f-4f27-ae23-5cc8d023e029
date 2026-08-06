@@ -7,7 +7,7 @@ import ScrollReveal from '@/components/ui/ScrollReveal';
 export default function HeroSection(): React.JSX.Element {
   return (
     <div data-webild-section="Hero" id="hero">
-      <section aria-label="Hero section" className="relative w-full min-h-[70vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden py-16 md:py-24">
+      <section aria-label="Hero section" className="relative w-full min-h-[70vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 w-full h-full">
           <ImageOrVideo
             imageSrc="https://storage.googleapis.com/webild/users/user_3HVH8DuWjLbu1ZBz99dN3DDNiEp/uploaded-1786013190911-bahc27jf.jpg"
@@ -16,7 +16,7 @@ export default function HeroSection(): React.JSX.Element {
           <div className="absolute inset-0 bg-black/50" />
         </div>
 
-        <div className="relative z-10 flex flex-col items-center text-center gap-6 w-content-width mx-auto px-4">
+        <ScrollReveal variant="fade-blur" className="relative z-10 flex flex-col items-center text-center gap-6 w-content-width mx-auto px-4">
           <TextAnimation
             text="Welcome to The Red Lion"
             variant="slide-up"
@@ -30,13 +30,13 @@ export default function HeroSection(): React.JSX.Element {
             variant="fade-blur"
             gradientText={false}
             tag="p"
-            className="text-lg md:text-xl text-white/90 max-w-2xl text-balance"
+            className="text-lg md:text-xl text-white/90 max-w-content-width text-balance"
           />
 
           <div className="flex flex-wrap justify-center gap-4 mt-2">
             <Button text="Book Now" href="#contact" variant="primary" />
           </div>
-        </div>
+        </ScrollReveal>
       </section>
     </div>
   );
