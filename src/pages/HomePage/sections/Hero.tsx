@@ -7,20 +7,12 @@ export default function HeroSection() {
     <section
       id="hero"
       data-webild-section="HeroSection"
-      className="relative w-full min-h-[85vh] md:min-h-svh flex items-center justify-center overflow-hidden"
+      className="relative w-full py-20 md:py-32 flex items-center justify-center overflow-hidden bg-background"
     >
-      {/* Full-width hero image spanning the entire area */}
-      <div className="absolute inset-0 w-full h-full -z-10 overflow-hidden">
-        <ImageOrVideo
-          imageSrc=""
-          className="w-full h-full object-cover scale-105"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/30" />
-        <div className="absolute inset-0 bg-black/30" />
-      </div>
+
 
       <div className="w-content-width mx-auto flex flex-col items-center text-center gap-6 relative z-10">
-        <div className="px-4 py-1.5 text-sm card rounded-full backdrop-blur-md bg-background/80 border border-foreground/10">
+        <div className="px-4 py-1.5 text-sm card rounded-full backdrop-blur-md border border-foreground/10">
           <p className="font-medium tracking-wide">Welcome to The Red Lion</p>
         </div>
 
