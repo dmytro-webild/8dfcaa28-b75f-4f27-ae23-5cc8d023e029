@@ -15,18 +15,9 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black/50" />
 
       <div className="relative z-10 w-content-width mx-auto px-6 flex flex-col items-center text-center gap-6 max-w-content-width">
-        <div className="flex flex-col items-center justify-center gap-4">
-          <img
-            src="https://storage.googleapis.com/webild/users/user_3HVH8DuWjLbu1ZBz99dN3DDNiEp/uploaded-1786018173880-kjy3wq7l.png"
-            alt="The Red Lion Emblem"
-            className="h-28 md:h-36 w-auto object-contain drop-shadow-md"
-          />
-          <img
-            src="https://storage.googleapis.com/webild/users/user_3HVH8DuWjLbu1ZBz99dN3DDNiEp/uploaded-1786018173878-faq83p20.png"
-            alt="The Red Lion"
-            className="h-12 md:h-16 w-auto object-contain drop-shadow-md"
-          />
-        </div>
+        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white drop-shadow">
+          Welcome to The Red Lion
+        </h1>
 
         <p className="text-lg md:text-xl text-white/90 leading-relaxed text-balance drop-shadow">
           Experience authentic Cornish hospitality and traditional pub classics in a historic coastal setting.
