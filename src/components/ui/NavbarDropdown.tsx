@@ -45,27 +45,9 @@ const NavbarDropdown = ({ logo, navItems, ctaButton }: NavbarDropdownProps) => {
       <div className="flex items-center justify-between p-2 xl:p-3 2xl:p-4 rounded backdrop-blur-sm card">
         <a href="/" className="pl-2 text-xl font-medium text-foreground">{logo}</a>
 
-        <div className="flex items-center gap-2 xl:gap-3 2xl:gap-4">
-          <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} />
-
-          <div
-            className="relative flex items-center justify-center size-9 rounded cursor-pointer primary-button"
-            onClick={() => setMenuOpen(!menuOpen)}
-          >
-            <span
-              className={cls(
-                "absolute w-3 h-px bg-primary-cta-text transition-all duration-300",
-                menuOpen ? "rotate-45" : "-translate-y-1"
-              )}
-            />
-            <span
-              className={cls(
-                "absolute w-3 h-px bg-primary-cta-text transition-all duration-300",
-                menuOpen ? "-rotate-45" : "translate-y-1"
-              )}
-            />
+          <div className="flex items-center gap-2 xl:gap-3 2xl:gap-4">
+            <Button text={ctaButton.text} href={ctaButton.href} variant="primary" animate={false} />
           </div>
-        </div>
       </div>
 
       <AnimatePresence>
