@@ -5,7 +5,7 @@ export default function ContactSection(): React.JSX.Element {
   const bookingUrl = "https://booking.designmynight.com/booking?venue=6a21a5b197dc93949143eb12&hide_offers=true&hide_powered_by=false&search_venues=false&monday_first=true&show_type_first=true";
 
   return (
-    <div id="contact" data-section="contact" data-webild-section="contact" className="bg-background py-16">
+    <div id="contact" data-section="contact" data-webild-section="contact" className="bg-background">
       <SectionErrorBoundary name="contact">
         <div className="w-content-width mx-auto px-6 flex flex-col items-center">
           <div className="text-center max-w-content-width mb-8">
@@ -19,14 +19,26 @@ export default function ContactSection(): React.JSX.Element {
 
           <div 
             id="dmn-booking-container"
-            className="w-full max-w-content-width min-h-[550px] flex justify-center items-center rounded-xl bg-card p-2 sm:p-4 shadow-sm border border-foreground/10 overflow-hidden"
+            className="w-full max-w-content-width min-h-[580px] flex flex-col justify-center items-center rounded-xl bg-card p-2 sm:p-4 shadow-sm border border-foreground/10 overflow-hidden"
           >
             <iframe
-              src={bookingUrl}
+              src="https://widgets.designmynight.com/booking-iframe?venue=6a21a5b197dc93949143eb12"
               title="DesignMyNight Table Booking"
-              className="w-full h-[550px] border-0 rounded-lg"
-              style={{ width: '100%', minHeight: '520px', border: 'none' }}
+              className="w-full h-[580px] border-0 rounded-lg bg-white"
+              allow="payment; geolocation"
             />
+          </div>
+
+          <div className="mt-6 text-center">
+            <a
+              href={bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="primary-button inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-medium"
+            >
+              <span>Book Table on DesignMyNight</span>
+              <span className="text-xs">↗</span>
+            </a>
           </div>
         </div>
       </SectionErrorBoundary>
