@@ -5,7 +5,7 @@ import React, { useEffect, useRef } from 'react';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function ContactSection(): React.JSX.Element {
-  const containerRef = useRef(null as any);
+  const containerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const cssUrl = "https://onsass.designmynight.com/?background-color=%23FFFFFF&primary-color=%236DA8A6&body-text-color=%23000000&outer-border-color=gray";
@@ -38,10 +38,10 @@ export default function ContactSection(): React.JSX.Element {
   }, []);
 
   return (
-    <div id="contact" data-section="contact" className="py-16 md:py-24 bg-background">
+    <div id="contact" data-section="contact" className="bg-background">
       <SectionErrorBoundary name="contact">
         <div className="w-content-width mx-auto px-6 flex flex-col items-center">
-          <div className="text-center max-w-2xl mb-10">
+          <div className="text-center max-w-content-width">
             <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-foreground">
               Book a Table
             </h2>
@@ -53,7 +53,7 @@ export default function ContactSection(): React.JSX.Element {
           <div 
             ref={containerRef}
             id="dmn-booking-container"
-            className="w-full max-w-2xl min-h-[420px] flex justify-center items-center rounded-xl bg-card p-4 sm:p-6 shadow-sm border border-foreground/10"
+            className="w-full max-w-content-width min-h-[420px] flex justify-center items-center rounded-xl bg-card p-4 sm:p-6 shadow-sm border border-foreground/10"
           >
           </div>
         </div>
