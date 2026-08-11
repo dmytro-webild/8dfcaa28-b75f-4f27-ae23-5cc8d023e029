@@ -17,13 +17,24 @@ export default function ContactSection(): React.JSX.Element {
             </p>
           </div>
 
-          <div 
-            id="dmn-booking-container"
-            className="w-full max-w-content-width min-h-[580px] flex flex-col justify-center items-center rounded-xl bg-card p-2 sm:p-4 shadow-sm border border-foreground/10 overflow-hidden"
-          >
+          <div className="w-full max-w-content-width min-h-[580px] rounded-xl bg-card p-2 sm:p-4 shadow-sm border border-foreground/10 overflow-hidden flex flex-col items-center justify-center">
             <iframe
-              src="https://widgets.designmynight.com/booking-iframe?venue=6a21a5b197dc93949143eb12"
-              title="DesignMyNight Table Booking"
+              title="DesignMyNight Booking Widget"
+              srcDoc={`<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="https://widgets.designmynight.com/">
+  <link rel="stylesheet" type="text/css" href="https://onsass.designmynight.com/?background-color=%23FFFFFF&primary-color=%236DA8A6&body-text-color=%23000000&outer-border-color=gray">
+  <style>
+    html, body { margin: 0; padding: 0; background-color: #ffffff; min-height: 520px; font-family: system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+<body>
+  <script src="https://widgets.designmynight.com/bookings-partner.min.js" dmn-booking-form="true" venue="6a21a5b197dc93949143eb12" hide-offers="true" hide-powered-by="false" search-venues="false" monday-first="true" locale="undefined"></script>
+</body>
+</html>`}
               className="w-full h-[580px] border-0 rounded-lg bg-white"
               allow="payment; geolocation"
             />
