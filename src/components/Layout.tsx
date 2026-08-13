@@ -56,20 +56,32 @@ export default function Layout() {
           title: "Visit Us",
           items: [
             {
-              label: "The Red Lion, Newquay",
-              href: "#",
+              label: "N Quay Hill, Newquay, TR7 1HE",
+              href: "https://maps.google.com/?q=N+Quay+Hill+Newquay+TR7+1HE",
             },
             {
-              label: "Cornwall, TR7 1AA",
-              href: "#",
+              label: "Redlion@trianglebarsgroup.com",
+              href: "mailto:Redlion@trianglebarsgroup.com",
             },
           ],
         },
         {
-          title: "Hours",
+          title: "Opening Hours",
           items: [
             {
-              label: "Mon-Sun: 11am - 11pm",
+              label: "Mon - Thu: 12pm - 12am",
+              href: "#",
+            },
+            {
+              label: "Fri - Sat: 10am - 1am",
+              href: "#",
+            },
+            {
+              label: "Sun: 10am - 11pm",
+              href: "#",
+            },
+            {
+              label: "Kitchen: 12pm - 9pm",
               href: "#",
             },
           ],
