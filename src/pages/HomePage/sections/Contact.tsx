@@ -9,28 +9,65 @@ export default function ContactSection(): React.JSX.Element {
     const container = widgetContainerRef.current;
     if (!container) return;
 
-    // Clear previous contents
     container.innerHTML = '';
 
     // Add stylesheet
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.type = 'text/css';
-    link.href = 'https://onsass.designmynight.com/?background-color=%23FFFFFF&primary-color=%232b180a&body-text-color=%23000000&outer-border-color=gray';
-    container.appendChild(link);
+    const stylesheetId = 'dmn-widget-style';
+    if (!document.getElementById(stylesheetId)) {
+      const link = document.createElement('link');
+      link.id = stylesheetId;
+      link.rel = 'stylesheet';
+      link.type = 'text/css';
+      link.href = 'https://onsass.designmynight.com/?background-color=%23FFFFFF&primary-color=%232b180a&body-text-color=%23000000&outer-border-color=gray';
+      document.head.appendChild(link);
+    }
 
-    // Add script tag with required dmn attributes
+    // Create fieldset element with required dmn attributes
+    const fieldset = document.createElement('fieldset');
+    fieldset.setAttribute('dmn-booking-form', 'true');
+    fieldset.setAttribute('venue', '6a21a5b197dc93949143eb12');
+    fieldset.setAttribute('hide-offers', 'true');
+    fieldset.setAttribute('hide-powered-by', 'false');
+    fieldset.setAttribute('search-venues', 'false');
+    fieldset.setAttribute('monday-first', 'true');
+    fieldset.style.border = 'none';
+    fieldset.style.padding = '0';
+    fieldset.style.margin = '0';
+    fieldset.style.width = '100%';
+    fieldset.style.minHeight = '500px';
+
+    container.appendChild(fieldset);
+
+    // Add script tag to trigger widget initialization
+    const scriptId = 'dmn-booking-script';
+    const oldScript = document.getElementById(scriptId);
+    if (oldScript) {
+      oldScript.remove();
+    }
+
     const script = document.createElement('script');
+    script.id = scriptId;
     script.src = 'https://widgets.designmynight.com/bookings-partner.min.js';
-    script.setAttribute('dmn-booking-form', 'true');
-    script.setAttribute('venue', '6a21a5b197dc93949143eb12');
-    script.setAttribute('hide-offers', 'true');
-    script.setAttribute('hide-powered-by', 'false');
-    script.setAttribute('search-venues', 'false');
-    script.setAttribute('monday-first', 'true');
     script.async = true;
-
     container.appendChild(script);
+
+    // Fallback: If the script fails to initialize an iframe within 2 seconds, embed direct iframe
+    const fallbackTimer = setTimeout(() => {
+      if (container && fieldset && fieldset.children.length === 0) {
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://booking.designmynight.com/booking?venue=6a21a5b197dc93949143eb12';
+        iframe.style.width = '100%';
+        iframe.style.height = '550px';
+        iframe.style.border = 'none';
+        iframe.style.borderRadius = '12px';
+        iframe.title = 'DesignMyNight Booking';
+        fieldset.appendChild(iframe);
+      }
+    }, 2000);
+
+    return () => {
+      clearTimeout(fallbackTimer);
+    };
   }, []);
 
   return (
